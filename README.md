@@ -1,4 +1,4 @@
-Development by Salman Hasan [Salman Zuberi Hussain]
+Development by Salman Hasan [Salman Zuberi Hussain] (2/28/1995) 
 
 Content/Images by Salman Hasan [Salman Zuberi Hussain] | Exclusively on Zub8eti.com
 

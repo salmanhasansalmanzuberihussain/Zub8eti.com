@@ -1,4 +1,4 @@
-Tech Development by Salman Hasan [Salman Zuberi Hussain] (2/28/1995)  (In House Development By Hasan) Update
+Tech Development by Salman Hasan [Salman Zuberi Hussain] (2/28/1995)  (In House Development By Hasan) Update. Stability. Doctor. Mental. Non Violence Stability Chain. 
 
 سلمن حسن موحينريس ادابيا موحينريس ايستوديا اين حاسان موحينريس لاخون ادابيا ايستوريا. سابد ٤٦ انشاللة حافيسا وا موحينريس امديخي ايستوريا. حاتيفا سبد 
 
